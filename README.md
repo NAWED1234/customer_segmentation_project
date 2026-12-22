@@ -125,6 +125,14 @@ Predict the segment of new customers using the saved model components.
 
 Population Stability Index (PSI) is also calculated for a basic data drift check.
 
+## Dataset Download
+
+The dataset used in this project is Online Retail II.
+
+[Download Online Retail II Dataset](https://docs.google.com/spreadsheets/d/1bGPOX6xD0EoOg_CKWIeeaEj_momBWnuw/edit?usp=drive_link)
+
+Download the dataset and keep the file in the same folder as `customer_segmentation.py`.
+
 ## Installation
 
 Install the required Python libraries:
